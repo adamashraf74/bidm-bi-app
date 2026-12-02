@@ -4,7 +4,7 @@ An interactive Business Intelligence dashboard built with **Streamlit** and **Pl
 
 🔗 **Live app:** <[https://adam-sales-dashboard.streamlit.app/]>
 
-![KPIs](screenshots/4 KPIs.png)
+![KPIs](screenshots/KPIs.png)
 ![Charts](screenshots/Charts.png)
 ![Insights](screenshots/Insights.png)
 
